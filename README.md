@@ -71,3 +71,4 @@ Chaque module genere automatiquement :
 - `outputs/models/` — checkpoints PyTorch
 - `outputs/figures/` — graphiques
 - `outputs/reports/` — rapports de metriques
+"# projet-deeplearning" 
