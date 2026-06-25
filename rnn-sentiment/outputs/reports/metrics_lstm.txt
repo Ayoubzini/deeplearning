@@ -1,0 +1,17 @@
+=== Sentiment IMDb - LSTM ===
+
+Accuracy: 0.6158
+F1-score: 0.6091
+
+              precision    recall  f1-score   support
+
+         neg       0.66      0.48      0.56      2500
+         pos       0.59      0.75      0.66      2500
+
+    accuracy                           0.62      5000
+   macro avg       0.62      0.62      0.61      5000
+weighted avg       0.62      0.62      0.61      5000
+
+Matrice de confusion:
+[[1212 1288]
+ [ 633 1867]]

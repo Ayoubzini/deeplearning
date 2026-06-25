@@ -1,0 +1,8 @@
+=== Métriques d'évaluation - California Housing ===
+
+MAE       : 0.349297
+RMSE      : 0.519018
+R² Score  : 0.794430
+
+Interprétation métier : les erreurs sont en dizaines de milliers de dollars (MedHouseVal × 100 000 $).
+  → Erreur moyenne absolue ≈ 34,930 $

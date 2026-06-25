@@ -1,0 +1,17 @@
+=== Sentiment IMDb - GRU ===
+
+Accuracy: 0.6510
+F1-score: 0.6438
+
+              precision    recall  f1-score   support
+
+         neg       0.62      0.79      0.69      2500
+         pos       0.71      0.51      0.59      2500
+
+    accuracy                           0.65      5000
+   macro avg       0.66      0.65      0.64      5000
+weighted avg       0.66      0.65      0.64      5000
+
+Matrice de confusion:
+[[1983  517]
+ [1228 1272]]

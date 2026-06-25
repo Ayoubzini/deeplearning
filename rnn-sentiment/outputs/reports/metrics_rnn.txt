@@ -1,0 +1,17 @@
+=== Sentiment IMDb - RNN ===
+
+Accuracy: 0.5000
+F1-score: 0.4528
+
+              precision    recall  f1-score   support
+
+         neg       0.50      0.21      0.29      2500
+         pos       0.50      0.79      0.61      2500
+
+    accuracy                           0.50      5000
+   macro avg       0.50      0.50      0.45      5000
+weighted avg       0.50      0.50      0.45      5000
+
+Matrice de confusion:
+[[ 516 1984]
+ [ 516 1984]]
